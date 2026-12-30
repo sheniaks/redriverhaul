@@ -144,10 +144,11 @@
   "Call": "Подзвонити",
   "Quote": "Ціна",
   "Don't want to pay the full price for junk removal?": "Не хочете платити повну ціну за вивіз?",
-  "We can carry your items out to the back lane, where the City picks them up.": "Ми можемо винести ваші речі до провулка за будинком (back lane), звідки їх забере місто.",
+  "For $50, we carry up to three items out to the back lane. The City picks them up for its own fee.": "За $50 ми винесемо до трьох речей у провулок за будинком (back lane). Місто забере їх за окрему плату.",
   "See how it works": "Як це працює",
   "Let us carry it out when": "Коли ми лише виносимо",
-  "The City's price suits you, but the lifting doesn't. Book the City pickup, and we'll carry your items to the back lane, or to the front street if you have no lane. You pay us only for the carrying.": "Ціна міста вам підходить, але виносити важко. Замовте міське вивезення, а ми винесемо речі до провулка за будинком (back lane) або до вулиці, якщо провулка немає. Нам ви платите лише за винесення.",
+  "The City's price suits you, but the lifting doesn't. Book the City pickup, and we'll carry your items to the back lane, or to the front street if you have no lane.": "Ціна міста вам підходить, але виносити важко. Замовте міське вивезення, а ми винесемо речі до провулка за будинком (back lane) або до вулиці, якщо провулка немає.",
+  "For up to three items. The City's own fee is separate. For more than three, ask us for a price.": "За винесення до трьох речей. Місту ви платите окремо. Якщо речей більше, запитайте в нас ціну.",
   "Ask about carrying it out": "Запитати про винесення"
  }
 }
