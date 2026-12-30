@@ -256,8 +256,8 @@ document.querySelectorAll('[data-load],[data-job]').forEach(a=>a.addEventListene
   for(const k of ['load','job'])if(a.dataset[k]){$(k).value=a.dataset[k]}
 }));
 const fail=(id,m)=>{$('e-'+id).textContent=m;$(id).setAttribute('aria-invalid',!!m);return !!m};
-// FormSubmit forwards the form to email. After activation, replace TO with the random alias it gives you.
-const TO=['sheniaks','gmail.com'].join('@');
+// FormSubmit forwards the form to email. This code is FormSubmit's private stand-in for the email address.
+const TO='31c2864d3217c0f8c2644c901aa739f2';
 const LIVE=/(^|\.)(github\.io|sheniaks\.com|redriverhaul\.com|localhost)$/.test(location.hostname);
 if(new URLSearchParams(location.search).has('sent')){$('done').hidden=false;$('done').scrollIntoView({block:'center'});$('done').focus({preventScroll:true})}
 let busy=0;
