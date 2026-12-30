@@ -3,22 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Junk Removal Winnipeg | Red River Haul</title>
-<meta name="claude:search" content="Landing page for Red River Haul, a junk removal and cleanout service in Winnipeg. Visitors compare load prices, see what is taken, and send a detailed quote request with photos. Brick red, pale sky and wheat yellow, with an illustrated truck beside a river.">
-<meta name="description" content="Junk removal and cleanouts in Winnipeg from $90. Send a few photos, get the full price, then decide. Furniture, garages, basements, estates and rental turnovers.">
+<meta name="claude:search" content="Landing page for Red River Haul, a Winnipeg service for junk removal, cleanouts, in-home moving and TV and IKEA delivery. Visitors compare load prices, see what is taken, and send a detailed quote request with photos. Brick red, pale sky and wheat yellow, with an illustrated truck beside a river. Links at the top switch between English, Ukrainian and Russian.">
+<meta name="description" content="Junk removal and cleanouts in Winnipeg from $90, plus in-home moving and TV and IKEA delivery. Send a few photos, get the full price, then decide.">
 <link rel="canonical" href="https://redriverhaul.com/">
+<link rel="alternate" hreflang="en" href="https://redriverhaul.com/">
+<link rel="alternate" hreflang="uk" href="https://redriverhaul.com/uk/">
+<link rel="alternate" hreflang="ru" href="https://redriverhaul.com/ru/">
+<link rel="alternate" hreflang="x-default" href="https://redriverhaul.com/">
 <meta property="og:url" content="https://redriverhaul.com/">
 <meta property="og:title" content="Red River Haul: junk removal in Winnipeg">
 <meta property="og:description" content="Send a few photos and get the full price before we lift anything. Single items from $90.">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_CA">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Red River Haul","url":"https://redriverhaul.com/","telephone":"+1-647-242-4221","description":"Junk removal and cleanouts in Winnipeg, Manitoba.","areaServed":{"@type":"City","name":"Winnipeg"},"priceRange":"$60-$500"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Red River Haul","url":"https://redriverhaul.com/","telephone":"+1-647-242-4221","description":"Junk removal, in-home moving, and TV and IKEA delivery in Winnipeg, Manitoba.","areaServed":{"@type":"City","name":"Winnipeg"},"priceRange":"$60-$500","knowsLanguage":["en","uk","ru"]}</script>
 <style>
 :root{--red:#9c2a1f;--deep:#5f1712;--sky:#d9ecf2;--wheat:#ffc94d;--ink:#2a1512;--paper:#fff;--line:#e3cfca}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--paper);color:var(--ink);color-scheme:light;font:19px/1.55 Overpass,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);color-scheme:light;overflow-wrap:break-word;font:19px/1.55 Overpass,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
 h1,h2,h3{line-height:1.08;margin:0;font-weight:800;text-wrap:balance}
 h2{font-size:clamp(30px,4.2vw,44px)}h3{font-size:21px}
 p{margin:0;max-width:62ch}a{color:inherit}
@@ -33,12 +39,23 @@ p{margin:0;max-width:62ch}a{color:inherit}
 <body>
 
 <style>
+.lang{background:var(--deep);color:#fff;padding:0 max(5vw,16px);font-size:17px}
+.lang .in{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px}
+.lang svg{width:20px;height:20px;margin-right:-8px;fill:none;stroke:currentColor;stroke-width:1.6}
+.lang a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}.lang a:hover{text-decoration:underline}
+.lang [aria-current]{color:var(--wheat);font-weight:800}
+.lang .hint{min-height:36px;padding:0 12px;border-radius:5px;background:var(--wheat);color:var(--ink);font-weight:800}
+@media(min-width:861px){.lang .in{justify-content:flex-end}}
+</style>
+<nav class="lang" aria-label="Language"><div class="in"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M2 10h16M10 2c5 5 5 11 0 16-5-5-5-11 0-16z"/></svg><a href="/" lang="en" hreflang="en" aria-current="page">English</a><a href="/uk/" lang="uk" hreflang="uk">Українська</a><a href="/ru/" lang="ru" hreflang="ru">Русский</a></div></nav>
+
+<style>
 header{position:sticky;top:0;z-index:5;background:var(--red);color:#fff;padding:10px max(5vw,16px)}
 header .in{display:flex;align-items:center;gap:26px}
 .logo{font-weight:800;font-size:22px;text-decoration:none;margin-right:auto;line-height:1.1}
-nav{display:flex;gap:24px}nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline}
+header nav{display:flex;gap:24px}header nav a{text-decoration:none;padding:10px 0}header nav a:hover{text-decoration:underline}
 header .btn{min-height:44px;padding:8px 16px}
-@media(max-width:860px){nav{display:none}}
+@media(max-width:860px){header nav{display:none}}
 </style>
 <header><div class="in">
   <a class="logo" href="#top">Red River Haul</a>
@@ -98,6 +115,8 @@ header .btn{min-height:44px;padding:8px 16px}
 .loads p{padding-bottom:10px}
 .extra{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:34px;padding-top:26px;border-top:1px solid var(--line)}
 .extra b{display:block;font-size:20px;margin-bottom:4px}
+.less{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 40px;margin-top:36px;padding:24px 26px;border-radius:8px;background:var(--sky)}
+.less p{flex:1 1 420px;max-width:none}.less b{display:block;font-size:24px;font-weight:800;line-height:1.2;margin-bottom:6px}
 @media(max-width:900px){.loads{grid-template-columns:1fr 1fr}.loads article:nth-child(3){border-left:0;padding-left:0}.loads article:nth-child(n+3){border-top:1px solid var(--line)}}
 @media(max-width:640px){.extra{grid-template-columns:1fr;gap:18px}}
 @media(max-width:430px){.loads article{padding-right:12px}.loads article+article{padding-left:12px}.loads article:nth-child(3){padding-left:0}.price{font-size:38px}}
@@ -116,6 +135,7 @@ header .btn{min-height:44px;padding:8px 16px}
     <p><b>Up to $50 off for reusable items</b>If your load holds things we can resell, we take it off the price. Items we take become ours.</p>
     <p><b>Quoted from your photos</b>Many stairs, heavy material such as concrete, and trips outside Winnipeg can change the price. We tell you first.</p>
   </div>
+  <div class="less"><p><b>Don't want to pay the full price for junk removal?</b>We can carry your items out to the back lane, where the City picks them up.</p><a class="btn alt" href="#city">See how it works</a></div>
 </div></section>
 
 <style>
@@ -142,6 +162,25 @@ header .btn{min-height:44px;padding:8px 16px}
 </div></section>
 
 <style>
+.move .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,5vw,72px);margin-top:32px}
+.move svg{display:block;width:100%;max-width:460px;height:auto;margin-bottom:18px}
+.move h3{font-size:clamp(24px,2.7vw,30px)}.move h3+p{margin-top:10px}.move .btn{margin-top:18px}
+.move .same{margin-top:36px;padding-top:22px;border-top:3px solid var(--red);max-width:none;font-size:21px;font-weight:600}
+@media(max-width:640px){.move .grid{grid-template-columns:1fr}}
+</style>
+<section class="band move" id="moving"><div class="in">
+  <h2>We also move and deliver</h2>
+  <p class="lead">Tell us what it is, where it is and where it goes. We'll text you a price.</p>
+  <div class="grid">
+    <div><svg viewBox="0 0 340 150" aria-hidden="true"><path d="M0 0h340v132H0z" fill="#d9ecf2"/><path d="M0 132h340v18H0z" fill="#c99257"/><path d="M162 0h14v132h-14z" fill="#9c2a1f"/><path d="M162 34h14v98h-14z" fill="#e9f4f7"/><rect x="30" y="72" width="96" height="36" rx="10" fill="#2f6f73"/><path d="M34 92h88v32H34z" fill="#3b8589"/><rect x="20" y="86" width="20" height="38" rx="8" fill="#245a5e"/><rect x="116" y="86" width="20" height="38" rx="8" fill="#245a5e"/><path d="M28 124h10v8H28zm90 0h10v8h-10z" fill="#2a1512"/><g fill="none" stroke="#3b8589" stroke-width="2.5" stroke-dasharray="6 5"><rect x="222" y="72" width="96" height="52" rx="10"/></g><path d="M78 50q90-46 180-2" fill="none" stroke="#9c2a1f" stroke-width="6" stroke-linecap="round"/><path d="M242 34l20 15-24 9" fill="none" stroke="#9c2a1f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h3>Moving inside your home</h3><p>A bed to another room, a dresser downstairs, a sofa up the stairs. We carry it and set it where you want it.</p><a class="btn" href="#quote" data-job="In-home moving">Ask about moving</a></div>
+    <div><svg viewBox="0 0 340 150" aria-hidden="true"><path d="M0 0h340v132H0z" fill="#ffe6a6"/><path d="M0 132h340v18H0z" fill="#c99257"/><rect x="24" y="28" width="150" height="88" rx="6" fill="#2a1512"/><rect x="31" y="35" width="136" height="74" fill="#d9ecf2"/><path d="M31 109l46-40 30 24 22-16 38 32z" fill="#8fb3a4"/><circle cx="140" cy="56" r="9" fill="#ffc94d"/><path d="M60 116h12l-8 16H52zm66 0h12l8 16h-12z" fill="#2a1512"/><path d="M206 20h34v112h-34z" fill="#d9a56b"/><path d="M240 20h10v112h-10z" fill="#b57f47"/><path d="M206 66h34v12h-34z" fill="#f0d9b5"/><path d="M262 58h52v74h-52z" fill="#c99257"/><path d="M314 58h10v74h-10z" fill="#a9743d"/><path d="M282 58h12v74h-12z" fill="#f0d9b5"/></svg>
+      <h3>TV and IKEA delivery</h3><p>We pick up your new TV or IKEA order and bring it inside. Pay the store first, then send us the order number.</p><a class="btn" href="#quote" data-job="TV or IKEA delivery">Ask about delivery</a></div>
+  </div>
+  <p class="same">Replacing something? We can take the old one away on the same trip.</p>
+</div></section>
+
+<style>
 .laptop{background:var(--wheat)}
 .laptop .in{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center}
 .laptop svg{width:150px;height:auto}.laptop .btn{background:var(--ink);color:#fff}.laptop .btn:hover{background:var(--deep)}
@@ -159,7 +198,7 @@ header .btn{min-height:44px;padding:8px 16px}
 .items ul{list-style:none;margin:14px 0 0;padding:0}.items li{padding:11px 0 11px 34px;border-top:1px solid var(--line);position:relative}
 .items li svg{position:absolute;left:2px;top:15px;width:20px;height:20px;fill:none;stroke:#1f6b4a;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}.items .no svg{stroke:var(--red)}
 .route{margin-top:44px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
-.route p{background:var(--sky);padding:18px}.route b{display:block;font-size:20px}.route p:last-child{background:#eadfdc}
+.route p{background:var(--sky);padding:18px}.route b{display:block;font-size:20px;overflow-wrap:anywhere}.route p:last-child{background:#eadfdc}
 @media(max-width:760px){.items .grid{grid-template-columns:1fr}.route{grid-template-columns:1fr 1fr}}
 </style>
 <section class="band items" id="items"><div class="in">
@@ -174,13 +213,15 @@ header .btn{min-height:44px;padding:8px 16px}
 </div></section>
 
 <style>
-.city{background:var(--sky)}.vs{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px);margin-top:28px}
-.vs p{margin-top:8px}@media(max-width:640px){.vs{grid-template-columns:1fr}}
+.city{background:var(--sky)}.vs{display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:clamp(24px,3.4vw,48px);margin-top:30px;align-items:start}
+.vs p{margin-top:8px}.vs .carry{background:#fff;border-radius:8px;padding:24px 26px 28px;margin-top:-6px}.vs .btn{margin-top:18px}
+@media(max-width:900px){.vs{grid-template-columns:1fr}.vs .carry{margin-top:0}}
 </style>
-<section class="band city"><div class="in">
+<section class="band city" id="city"><div class="in">
   <h2>The City may be cheaper, and that's fine</h2>
   <div class="vs">
     <div><h3>Use City pickup when</h3><p>You have a few large items, can get them outside yourself, and can wait for collection day. It cost $25 an item in 2026. Check the current fee and book at <a href="https://myutility.winnipeg.ca">myutility.winnipeg.ca</a>.</p></div>
+    <div class="carry"><h3>Let us carry it out when</h3><p>The City's price suits you, but the lifting doesn't. Book the City pickup, and we'll carry your items to the back lane, or to the front street if you have no lane. You pay us only for the carrying.</p><a class="btn" href="#quote" data-job="Carry out for City pickup">Ask about carrying it out</a></div>
     <div><h3>Use us when</h3><p>It has to be carried out of the house, it's a mixed load, there's too much for the curb, or you're working to a deadline.</p></div>
   </div>
 </div></section>
@@ -198,16 +239,16 @@ input,select,textarea{display:block;width:100%;margin-top:6px;min-height:60px;pa
 </style>
 <section class="band quote" id="quote"><div class="in grid">
   <div><h2>Get your price</h2>
-    <p class="lead">The easiest way is to call. Tell us what you'd like gone, and we'll take it from there.</p>
+    <p class="lead">The easiest way is to call. Tell us what you need, and we'll take it from there. We speak English, Ukrainian and Russian.</p>
     <p style="margin-top:22px">Call or text</p><a class="num" href="tel:+16472424221">647-242-4221</a>
     <p style="margin-top:22px">Or fill in this short form, and we'll call or text you back with a price. There's no cost to ask.</p></div>
   <form id="f" method="POST" enctype="multipart/form-data" novalidate>
     <div id="done" class="w" hidden tabindex="-1"><h3>Request sent</h3><p>Thank you. We'll call or text you with a price. If you'd rather not wait, call 647-242-4221.</p></div>
     <label for="name">Your name<input id="name" name="Name" autocomplete="name" required aria-describedby="e-name"><span class="err" id="e-name"></span></label>
     <label for="phone">Your phone number<input id="phone" name="Phone" type="tel" autocomplete="tel" required aria-describedby="e-phone"><span class="err" id="e-phone"></span></label>
-    <label for="notes">What would you like removed?<textarea id="notes" name="Items" rows="3" required aria-describedby="h-notes e-notes"></textarea><small id="h-notes">For example: a sofa and two mattresses in the basement</small><span class="err" id="e-notes"></span></label>
+    <label for="notes">What should we remove, move or deliver?<textarea id="notes" name="Items" rows="3" required aria-describedby="h-notes e-notes"></textarea><small id="h-notes">For example: a sofa and two mattresses in the basement, or a new TV from the store</small><span class="err" id="e-notes"></span></label>
     <label for="photos">Add photos, if you can <small>(optional)</small><input id="photos" type="file" accept="image/*" multiple aria-describedby="ph"><small id="ph" role="status"></small></label>
-    <input type="hidden" name="Size chosen" id="load" value="Not chosen"><input type="hidden" name="Job chosen" id="job" value="Not chosen">
+    <input type="hidden" name="Language" value="English"><input type="hidden" name="Size chosen" id="load" value="Not chosen"><input type="hidden" name="Job chosen" id="job" value="Not chosen">
     <div id="files" hidden></div>
     <input name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
     <input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_subject" id="subject"><input type="hidden" name="_next" id="next">
@@ -223,13 +264,14 @@ details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px so
 summary{cursor:pointer;font-weight:800;font-size:19px;padding:16px 0;min-height:44px}details p{padding:0 0 18px 20px}
 @media(max-width:800px){.faq .in{grid-template-columns:1fr}}
 footer{background:var(--ink);color:#fff;padding:44px max(5vw,16px) 48px}footer .in{display:flex;flex-wrap:wrap;gap:24px 60px;justify-content:space-between}footer p{margin-top:6px}
-.bar{display:none}@media(max-width:700px){.bar{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;position:fixed;inset:auto 0 0;z-index:6;background:var(--deep)}.bar a{background:var(--wheat);text-align:center;padding:15px 4px;font-weight:800;text-decoration:none}footer{padding-bottom:104px}header .btn{display:none}}
+.bar{display:none}@media(max-width:700px){.bar{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;position:fixed;inset:auto 0 0;z-index:6;background:var(--deep)}.bar a{background:var(--wheat);text-align:center;padding:15px 4px;font-weight:800;text-decoration:none}html:is([lang=uk],[lang=ru]) .bar a{font-size:clamp(14px,4.3vw,19px)}footer{padding-bottom:104px}header .btn{display:none}}
 </style>
 <section class="band faq" id="questions"><div class="in"><h2>Common questions</h2><div>
   <details open><summary>How much does junk removal cost in Winnipeg?</summary><p>With us, $90 for a single large item, $160 for a quarter load, $275 for a half load and $500 for a full load. A photo is enough for us to tell you which one you need.</p></details>
   <details><summary>Is tax included?</summary><p>The prices above are before tax. If tax applies to your job, your quote shows it and the final total.</p></details>
   <details><summary>Can the price change when you arrive?</summary><p>Only if the load is different from your photos. We tell you the new price before we lift anything, and you can say no.</p></details>
   <details><summary>Do you carry things from upstairs or the basement?</summary><p>Yes. Mention stairs and tight corners in your request so the quote is right.</p></details>
+  <details><summary>Can you pick up my IKEA order or a new TV?</summary><p>Yes. Pay the store first, then send us the order number, the pickup time and your address. We're an independent service, not part of IKEA.</p></details>
   <details><summary>Do I need to be home?</summary><p>For cleanouts, yes, at least at the start. For something left in a garage or yard, we can arrange it by text.</p></details>
   <details><summary>Do you work in winter?</summary><p>Yes, weather and roads permitting. Please clear a path to the door or garage.</p></details>
   <details><summary>How do I pay?</summary><p>By e-Transfer or cash when the job is done.</p></details>
@@ -238,12 +280,15 @@ footer{background:var(--ink);color:#fff;padding:44px max(5vw,16px) 48px}footer .
 </div></div></section>
 </main>
 
-<footer><div class="in"><div><b style="font-size:24px">Red River Haul</b><p>Junk removal and cleanouts in Winnipeg, Manitoba</p></div><div><b>Call or text</b><p><a href="tel:+16472424221">647-242-4221</a></p></div><div><b>Home base</b><p>East Winnipeg</p></div></div></footer>
+<footer><div class="in"><div><b style="font-size:24px">Red River Haul</b><p>Junk removal, in-home moving and delivery in Winnipeg, Manitoba</p></div><div><b>Call or text</b><p><a href="tel:+16472424221">647-242-4221</a></p></div><div><b>Home base</b><p>East Winnipeg</p></div></div></footer>
 <div class="bar"><a href="sms:+16472424221">Text</a><a href="tel:+16472424221">Call</a><a href="#quote">Quote</a></div>
 
+<script type="application/json" id="words">{"preparing": "Preparing photos...", "one": "1 photo ready.", "many": "{n} photos ready.", "five": "Only the first 5 are sent.", "bad": "{n} could not be added. You can text it to us.", "name": "Please add your name.", "phone": "Please enter all 10 digits, like 204-555-0123.", "notes": "Please tell us what you need.", "preview": "Not sent: this is a preview. The form sends from the live website only.", "sending": "Sending...", "send": "Get my price"}</script>
 <script>
 {
-const $=i=>document.getElementById(i);
+const $=i=>document.getElementById(i),T=JSON.parse($('words').textContent),say=(k,n)=>T[k].replace('{n}',n);
+// point out the visitor's own language
+document.querySelectorAll('.lang a:not([aria-current])').forEach(a=>{if(a.lang===(navigator.language||'').slice(0,2))a.className='hint'});
 document.querySelectorAll('svg[data-n]').forEach(s=>{
   const n=+s.dataset.n;let g='';
   for(let i=0;i<8;i++){const c=i>>1,r=i&1;g+=`<rect x="${12+c*33}" y="${43-r*31}" width="30" height="28" rx="2" fill="${i<n?'#ffc94d':'none'}" stroke="${i<n?'#b07a10':'#c9b3ae'}" stroke-width="1.5" ${i<n?'':'stroke-dasharray="4 4"'}/>`}
@@ -268,7 +313,7 @@ const shrink=async f=>{ // smaller photos keep the request under FormSubmit's 10
   return new File([o],f.name.replace(/\.\w+$/,'')+'.jpg',{type:'image/jpeg'});
 };
 $('photos').addEventListener('change',async()=>{
-  const run=++busy,all=[...$('photos').files],box=$('files');box.textContent='';$('send').disabled=true;$('ph').textContent=all.length?'Preparing photos...':'';
+  const run=++busy,all=[...$('photos').files],box=$('files');box.textContent='';$('send').disabled=true;$('ph').textContent=all.length?T.preparing:'';
   let size=0,bad=0,n=0;const made=[];
   for(const f of all.slice(0,5)){
     let o=f;try{o=await shrink(f)}catch{if(!/^image\//.test(f.type)){bad++;continue}}
@@ -278,25 +323,25 @@ $('photos').addEventListener('change',async()=>{
   }
   if(run!==busy)return;
   box.append(...made);$('send').disabled=false;
-  $('ph').textContent=all.length?`${n} ${n===1?'photo':'photos'} ready.${all.length>5?' Only the first 5 are sent.':''}${bad?` ${bad} could not be added. You can text it to us.`:''}`:'';
+  $('ph').textContent=all.length?[n===1?T.one:say('many',n),all.length>5&&T.five,bad&&say('bad',bad)].filter(Boolean).join(' '):'';
 });
 $('f').addEventListener('submit',e=>{
   const ph=$('phone').value.replace(/\D/g,'').replace(/^1(?=\d{10}$)/,'');
   const errs=[
-    fail('name',$('name').value.trim()?'':'Please add your name.')&&'name',
-    fail('phone',/^[2-9]\d{9}$/.test(ph)?'':'Please enter all 10 digits, like 204-555-0123.')&&'phone',
-    fail('notes',$('notes').value.trim()?'':"Please tell us what you'd like removed.")&&'notes'].filter(Boolean);
+    fail('name',$('name').value.trim()?'':T.name)&&'name',
+    fail('phone',/^[2-9]\d{9}$/.test(ph)?'':T.phone)&&'phone',
+    fail('notes',$('notes').value.trim()?'':T.notes)&&'notes'].filter(Boolean);
   $('st').textContent='';
   if(errs.length){e.preventDefault();$(errs[0]).focus();return}
-  if(!LIVE){e.preventDefault();$('st').textContent='Not sent: this is a preview. The form sends from the live website only.';return}
+  if(!LIVE){e.preventDefault();$('st').textContent=T.preview;return}
   $('phone').value=ph.replace(/(\d{3})(\d{3})(\d{4})/,'$1-$2-$3');
-  $('subject').value=`Quote request from ${$('name').value.trim()}, ${$('phone').value}`;
+  const L=$('f').elements.Language.value;$('subject').value=`Quote request from ${$('name').value.trim()}, ${$('phone').value}${L==='English'?'':` (${L})`}`;
   $('next').value=location.origin+location.pathname+'?sent=1';
-  $('f').action='https://formsubmit.co/'+TO;$('send').textContent='Sending...';
+  $('f').action='https://formsubmit.co/'+TO;$('send').textContent=T.sending;
 });
 $('f').addEventListener('input',e=>{if($('e-'+e.target.id))fail(e.target.id,'')});
 document.querySelector('a[href="#privacy"]').addEventListener('click',()=>{$('privacy').open=true});
-addEventListener('pageshow',()=>{$('send').textContent='Get my price'});
+addEventListener('pageshow',()=>{$('send').textContent=T.send});
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#f input[id]:not([type=file]):not([type=hidden]),#f select,#notes').forEach(e=>{was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b){e.value=b;if(e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))}})})</script>

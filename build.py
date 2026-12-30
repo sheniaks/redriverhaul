@@ -1,0 +1,77 @@
+"""Builds the other languages from index.html:  python3 build.py
+
+index.html is the English page and the only one to edit by hand. Translations are in lang/<code>.json.
+The build stops if a text has no translation, if a translation is no longer used,
+or if a price, phone number or date in a translation differs from the English one."""
+import json, pathlib, re, sys
+
+ROOT = pathlib.Path(__file__).resolve().parent
+SITE = 'https://redriverhaul.com/'
+KEEP = {'Red River Haul', '4R Winnipeg Depots', 'myutility.winnipeg.ca', 'English', 'Українська', 'Русский'}
+TOKENS = re.compile(r'(<!--[\s\S]*?-->|<script[\s\S]*?</script>|<style[\s\S]*?</style>|<[^>]+>)')
+numbers = lambda text: sorted(re.findall(r'\d+', text))
+
+
+def build(code):
+    lang = json.loads((ROOT / 'lang' / f'{code}.json').read_text(encoding='utf-8'))
+    texts, used, problems = lang['text'], set(), []
+
+    def tr(text):
+        if text in KEEP or not re.search(r'[A-Za-z]', text):
+            return text
+        used.add(text)
+        new = texts.get(text)
+        if new is None:
+            problems.append(f'no translation: {text}')
+            return text
+        if numbers(new) != numbers(text):
+            problems.append(f'numbers differ: {text} -> {new}')
+        return new
+
+    def words(tag):
+        source = json.loads(re.search(r'>([\s\S]*)</script>', tag)[1])
+        for key in source.keys() ^ lang['words'].keys():
+            problems.append(f'script words differ: {key}')
+        return '<script type="application/json" id="words">' + json.dumps(lang['words'], ensure_ascii=False) + '</script>'
+
+    out = []
+    for token in TOKENS.split((ROOT / 'index.html').read_text(encoding='utf-8')):
+        if not token.startswith('<'):
+            text = token.strip()
+            token = token.replace(text, tr(text), 1) if text else token
+        elif token.startswith('<meta name="claude:search"'):
+            token = ''
+        elif 'id="words"' in token:
+            token = words(token)
+        elif token.startswith('<script type="application/ld+json"'):
+            data = json.loads(re.search(r'>([\s\S]*)</script>', token)[1])
+            data.update(url=SITE + code + '/', description=tr(data['description']))
+            token = '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + '</script>'
+        elif token.startswith('<html'):
+            token = f'<html lang="{code}">'
+        elif token.startswith(('<link rel="canonical"', '<meta property="og:url"')):
+            token = token.replace(SITE, SITE + code + '/')
+        elif token.startswith('<meta property="og:locale"'):
+            token = f'<meta property="og:locale" content="{lang["locale"]}">'
+        elif re.match(r'<meta (name="description"|property="og:(title|description)")', token):
+            token = re.sub(r'content="([^"]*)"', lambda m: f'content="{tr(m[1])}"', token)
+        elif token.startswith('<input type="hidden" name="Language"'):
+            token = token.replace('English', lang['name'])
+        elif 'hreflang=' in token and token.startswith('<a '):
+            token = token.replace(' aria-current="page"', '')
+            if f'hreflang="{code}"' in token:
+                token = token[:-1] + ' aria-current="page">'
+        elif 'aria-label="' in token:
+            token = re.sub(r'aria-label="([^"]*)"', lambda m: f'aria-label="{tr(m[1])}"', token)
+        out.append(token)
+    problems += [f'not used any more: {t}' for t in texts.keys() - used]
+    if problems:
+        sys.exit(f'{code}:\n  ' + '\n  '.join(problems))
+    page = ROOT / code / 'index.html'
+    page.parent.mkdir(exist_ok=True)
+    page.write_text(''.join(out), encoding='utf-8')
+    print(f'{page.relative_to(ROOT)}: {len(used)} texts')
+
+
+for file in sorted((ROOT / 'lang').glob('*.json')):
+    build(file.stem)
