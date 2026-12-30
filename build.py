@@ -7,7 +7,7 @@ import json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent
 SITE = 'https://redriverhaul.com/'
-KEEP = {'Red River Haul', '4R Winnipeg Depots', 'myutility.winnipeg.ca', 'English', 'Українська', 'Русский'}
+KEEP = {'Red River Haul', '4R Winnipeg Depots', 'myutility.winnipeg.ca', 'English', 'Français', 'Українська', 'Русский'}
 TOKENS = re.compile(r'(<!--[\s\S]*?-->|<script[\s\S]*?</script>|<style[\s\S]*?</style>|<[^>]+>)')
 numbers = lambda text: sorted(re.findall(r'\d+', text))
 
@@ -17,6 +17,8 @@ def build(code):
     texts, used, problems = lang['text'], set(), []
 
     def tr(text):
+        if 'price' in lang and re.fullmatch(r'\$\d+', text):  # French writes 90 $
+            return lang['price'].replace('{n}', text[1:])
         if text in KEEP or not re.search(r'[A-Za-z]', text):
             return text
         used.add(text)
@@ -39,6 +41,8 @@ def build(code):
         if not token.startswith('<'):
             text = token.strip()
             token = token.replace(text, tr(text), 1) if text else token
+        elif token == '<!--note-->':
+            token = f'<p class="note">{lang["note"]}</p>' if 'note' in lang else ''
         elif token.startswith('<meta name="claude:search"'):
             token = ''
         elif 'id="words"' in token:
