@@ -9,7 +9,10 @@
   "bad": "Не удалось добавить: {n}. Можете прислать их в сообщении.",
   "name": "Пожалуйста, укажите имя.",
   "phone": "Введите все 10 цифр, например 204-555-0123.",
+  "check": "Похоже, в номере ошибка. Проверьте его, пожалуйста.",
+  "ask": "Номер правильный? Если да, продолжайте.",
   "notes": "Напишите, что вам нужно.",
+  "plain": "Пишите, пожалуйста, обычными словами, без кода.",
   "preview": "Не отправлено: это предварительный просмотр. Форма работает только на настоящем сайте.",
   "sending": "Отправляем...",
   "send": "Узнать цену"
@@ -30,7 +33,7 @@
   "Tell us what needs to go. We give you the full price, and you decide. Single items from $90.": "Скажите, что нужно вывезти. Мы назовём полную цену до начала работы, а вы решите. Одна вещь от $90.",
   "Call 647-242-4221": "Позвонить 647-242-4221",
   "Ask for a price online": "Узнать цену онлайн",
-  "A red truck loaded with a sofa, a lamp and boxes, driving beside the river": "Красный грузовик с диваном, лампой и коробками едет вдоль реки",
+  "A red truck loaded with a sofa, a lamp and boxes, driving past Winnipeg landmarks: the Legislative Building, the Canadian Museum for Human Rights, the Esplanade Riel bridge and St. Boniface Cathedral": "Красный грузовик с диваном, лампой и коробками едет мимо достопримечательностей Виннипега: здания Законодательного собрания, Канадского музея прав человека, моста Esplanade Riel и собора Святого Бонифация",
   "Pay for the space you use": "Платите только за место в кузове",
   "Loading, hauling and disposal are included. Your quote shows the final total, with any tax that applies, before you say yes.": "Погрузка, перевозка и утилизация уже в цене. Прежде чем согласиться, вы увидите итоговую сумму с налогом, если он есть.",
   "Single large item": "Одна большая вещь",
@@ -149,6 +152,9 @@
   "Let us carry it out when": "Когда мы только выносим",
   "The City's price suits you, but the lifting doesn't. Book the City pickup, and we'll carry your items to the back lane, or to the front street if you have no lane.": "Цена города вам подходит, но выносить тяжело. Закажите городской вывоз, а мы вынесем вещи в переулок за домом (back lane) или к улице, если переулка нет.",
   "For up to three items. The City's own fee is separate. For more than three, ask us for a price.": "За вынос до трёх вещей. Городу вы платите отдельно. Если вещей больше, спросите у нас цену.",
-  "Ask about carrying it out": "Спросить о выносе"
+  "Ask about carrying it out": "Спросить о выносе",
+  "Please text or call us instead": "Лучше напишите или позвоните нам",
+  "Our form isn't answering right now, so your request may not reach us. We've put it in a text message for you.": "Форма сейчас не отвечает, поэтому запрос может до нас не дойти. Мы уже вставили его в сообщение для вас.",
+  "Text my request": "Отправить запрос сообщением"
  }
 }

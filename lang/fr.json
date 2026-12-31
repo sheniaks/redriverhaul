@@ -11,7 +11,10 @@
   "bad": "Photos non ajoutées : {n}. Vous pouvez nous les envoyer par texto.",
   "name": "Veuillez inscrire votre nom.",
   "phone": "Veuillez inscrire les 10 chiffres, par exemple 204-555-0123.",
+  "check": "Ce numéro ne semble pas correct. Veuillez le vérifier.",
+  "ask": "Ce numéro est-il correct? Si oui, continuez.",
   "notes": "Veuillez nous dire ce qu’il vous faut.",
+  "plain": "Utilisez seulement des mots simples, sans code.",
   "preview": "Non envoyé : ceci est un aperçu. Le formulaire fonctionne seulement sur le vrai site.",
   "sending": "Envoi en cours...",
   "send": "Obtenir mon prix"
@@ -28,11 +31,11 @@
   "What we do": "Nos services",
   "What we take": "Ce que nous prenons",
   "Questions": "Questions",
-  "Junk removal in Winnipeg, priced before we lift": "Ramassage d’encombrants à Winnipeg, à un prix fixé d’avance",
+  "Junk removal in Winnipeg, priced before we lift": "Ramassage d’encombrants à Winnipeg",
   "Tell us what needs to go. We give you the full price, and you decide. Single items from $90.": "Dites-nous ce qui doit partir. Nous vous donnons le prix total, et vous décidez. À partir de 90 $ pour un gros article.",
   "Call 647-242-4221": "Appeler le 647-242-4221",
   "Ask for a price online": "Demander un prix en ligne",
-  "A red truck loaded with a sofa, a lamp and boxes, driving beside the river": "Un camion rouge chargé d’un divan, d’une lampe et de boîtes roule au bord de la rivière",
+  "A red truck loaded with a sofa, a lamp and boxes, driving past Winnipeg landmarks: the Legislative Building, the Canadian Museum for Human Rights, the Esplanade Riel bridge and St. Boniface Cathedral": "Un camion rouge chargé d’un divan, d’une lampe et de boîtes passe devant des lieux connus de Winnipeg : le Palais législatif, le Musée canadien pour les droits de la personne, le pont Esplanade Riel et la cathédrale de Saint-Boniface",
   "Pay for the space you use": "Payez seulement l’espace utilisé",
   "Loading, hauling and disposal are included. Your quote shows the final total, with any tax that applies, before you say yes.": "Le chargement, le transport et l’élimination sont compris. Avant de dire oui, vous voyez le total final, avec les taxes s’il y en a.",
   "Single large item": "Un gros article",
@@ -151,6 +154,9 @@
   "Let us carry it out when": "Laissez-nous sortir vos articles si",
   "The City's price suits you, but the lifting doesn't. Book the City pickup, and we'll carry your items to the back lane, or to the front street if you have no lane.": "Le prix de la Ville vous convient, mais vos articles sont trop lourds à porter. Réservez la collecte de la Ville, et nous les porterons dans la ruelle, ou au bord de la rue si vous n’avez pas de ruelle.",
   "For up to three items. The City's own fee is separate. For more than three, ask us for a price.": "Pour un maximum de trois articles. Les frais de la Ville sont à part. S’il y en a plus, demandez-nous un prix.",
-  "Ask about carrying it out": "Se renseigner sur ce service"
+  "Ask about carrying it out": "Se renseigner sur ce service",
+  "Please text or call us instead": "Textez-nous ou appelez-nous plutôt",
+  "Our form isn't answering right now, so your request may not reach us. We've put it in a text message for you.": "Notre formulaire ne répond pas en ce moment, et votre demande risque de ne pas nous parvenir. Nous l’avons mise dans un message texte pour vous.",
+  "Text my request": "Texter ma demande"
  }
 }

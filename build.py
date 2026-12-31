@@ -7,7 +7,9 @@ import json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent
 SITE = 'https://redriverhaul.com/'
-KEEP = {'Red River Haul', '4R Winnipeg Depots', 'myutility.winnipeg.ca', 'English', 'Français', 'Українська', 'Русский'}
+PAGE = (ROOT / 'index.html').read_text(encoding='utf-8')
+NAMES = dict(re.findall(r'<a [^>]*hreflang="(\w+)"[^>]*>([^<]+)</a>', PAGE))  # the language menu: code and own name
+KEEP = {'Red River Haul', '4R Winnipeg Depots', 'myutility.winnipeg.ca', *NAMES.values()}
 TOKENS = re.compile(r'(<!--[\s\S]*?-->|<script[\s\S]*?</script>|<style[\s\S]*?</style>|<[^>]+>)')
 numbers = lambda text: sorted(re.findall(r'\d+', text))
 
@@ -37,14 +39,12 @@ def build(code):
         return '<script type="application/json" id="words">' + json.dumps(lang['words'], ensure_ascii=False) + '</script>'
 
     out = []
-    for token in TOKENS.split((ROOT / 'index.html').read_text(encoding='utf-8')):
+    for token in TOKENS.split(PAGE.replace('<b class="now">English</b>', f'<b class="now">{NAMES[code]}</b>')):
         if not token.startswith('<'):
             text = token.strip()
             token = token.replace(text, tr(text), 1) if text else token
         elif token == '<!--note-->':
             token = f'<p class="note">{lang["note"]}</p>' if 'note' in lang else ''
-        elif token.startswith('<meta name="claude:search"'):
-            token = ''
         elif 'id="words"' in token:
             token = words(token)
         elif token.startswith('<script type="application/ld+json"'):
@@ -52,7 +52,7 @@ def build(code):
             data.update(url=SITE + code + '/', description=tr(data['description']))
             token = '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + '</script>'
         elif token.startswith('<html'):
-            token = f'<html lang="{code}">'
+            token = f'<html lang="{lang.get("html", code)}">'
         elif token.startswith(('<link rel="canonical"', '<meta property="og:url"')):
             token = token.replace(SITE, SITE + code + '/')
         elif token.startswith('<meta property="og:locale"'):
@@ -68,6 +68,8 @@ def build(code):
         elif 'aria-label="' in token:
             token = re.sub(r'aria-label="([^"]*)"', lambda m: f'aria-label="{tr(m[1])}"', token)
         out.append(token)
+    if f'<link rel="alternate" hreflang="{code}" href="{SITE}{code}/">' not in PAGE:
+        problems.append('missing from the hreflang links in the head of index.html')
     problems += [f'not used any more: {t}' for t in texts.keys() - used]
     if problems:
         sys.exit(f'{code}:\n  ' + '\n  '.join(problems))
@@ -77,5 +79,7 @@ def build(code):
     print(f'{page.relative_to(ROOT)}: {len(used)} texts')
 
 
+if missing := NAMES.keys() - {'en'} - {f.stem for f in (ROOT / 'lang').glob('*.json')}:
+    sys.exit(f'in the menu but not in lang/: {missing}')
 for file in sorted((ROOT / 'lang').glob('*.json')):
     build(file.stem)

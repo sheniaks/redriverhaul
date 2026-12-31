@@ -9,7 +9,10 @@
   "bad": "Не вдалося додати: {n}. Можете надіслати їх у повідомленні.",
   "name": "Будь ласка, вкажіть ім’я.",
   "phone": "Введіть усі 10 цифр, наприклад 204-555-0123.",
+  "check": "Схоже, у номері помилка. Перевірте його, будь ласка.",
+  "ask": "Номер правильний? Якщо так, продовжуйте.",
   "notes": "Напишіть, що вам потрібно.",
+  "plain": "Пишіть, будь ласка, звичайними словами, без коду.",
   "preview": "Не надіслано: це попередній перегляд. Форма працює лише на справжньому сайті.",
   "sending": "Надсилаємо...",
   "send": "Дізнатися ціну"
@@ -30,7 +33,7 @@
   "Tell us what needs to go. We give you the full price, and you decide. Single items from $90.": "Скажіть, що треба вивезти. Ми назвемо повну ціну до початку роботи, а ви вирішите. Одна річ від $90.",
   "Call 647-242-4221": "Подзвонити 647-242-4221",
   "Ask for a price online": "Дізнатися ціну онлайн",
-  "A red truck loaded with a sofa, a lamp and boxes, driving beside the river": "Червона вантажівка з диваном, лампою та коробками їде вздовж річки",
+  "A red truck loaded with a sofa, a lamp and boxes, driving past Winnipeg landmarks: the Legislative Building, the Canadian Museum for Human Rights, the Esplanade Riel bridge and St. Boniface Cathedral": "Червона вантажівка з диваном, лампою та коробками їде повз визначні місця Вінніпега: будівлю Законодавчих зборів, Канадський музей прав людини, міст Esplanade Riel і собор Святого Боніфація",
   "Pay for the space you use": "Платите лише за місце в кузові",
   "Loading, hauling and disposal are included. Your quote shows the final total, with any tax that applies, before you say yes.": "Завантаження, перевезення й утилізація вже в ціні. Перш ніж погодитися, ви побачите остаточну суму з податком, якщо він є.",
   "Single large item": "Одна велика річ",
@@ -149,6 +152,9 @@
   "Let us carry it out when": "Коли ми лише виносимо",
   "The City's price suits you, but the lifting doesn't. Book the City pickup, and we'll carry your items to the back lane, or to the front street if you have no lane.": "Ціна міста вам підходить, але виносити важко. Замовте міське вивезення, а ми винесемо речі до провулка за будинком (back lane) або до вулиці, якщо провулка немає.",
   "For up to three items. The City's own fee is separate. For more than three, ask us for a price.": "За винесення до трьох речей. Місту ви платите окремо. Якщо речей більше, запитайте в нас ціну.",
-  "Ask about carrying it out": "Запитати про винесення"
+  "Ask about carrying it out": "Запитати про винесення",
+  "Please text or call us instead": "Краще напишіть або зателефонуйте нам",
+  "Our form isn't answering right now, so your request may not reach us. We've put it in a text message for you.": "Форма зараз не відповідає, тому запит може до нас не дійти. Ми вже вставили його в повідомлення для вас.",
+  "Text my request": "Надіслати запит повідомленням"
  }
 }
